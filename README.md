@@ -38,7 +38,7 @@ Aplicación web desarrollada con Next.js para acortar URLs, gestionar enlaces y 
 Clona el proyecto:
 
 ```bash
-git clone https://github.com/TU-USUARIO/short-app.git
+git clone https://github.com/luisquesada06/short-app.git
 ````
 
 Entra al proyecto:
@@ -87,9 +87,8 @@ http://localhost:3000
 
 Proyecto desplegado en Vercel:
 
-```txt
-https://TU-PROYECTO.vercel.app
-```
+https://short-app-indol.vercel.app/login
+
 
 ---
 
